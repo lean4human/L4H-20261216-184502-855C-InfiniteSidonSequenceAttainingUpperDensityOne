@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-184502-855C-InfiniteSidonSequenceAttainingUpperDensityOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2d59606fec6d717ccde3a212a87b096174394011239ee5380e88e6d26a44f533",
+      "source": {
+        "revision": "e0fdc9708cb7b56fbe4d57dee37bf13668243078",
+        "path": "README.md",
+        "sha256": "6f58316afc23b6c0d631f5604607ded3e35e0af07656ca9cf6653e95508771ef",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed pp. 98–99 (PDF pp. 10–11). The definition is in the first paragraph on p. 98. The conjecture and strict counting cutoff occur in the infinite-sequence paragraph after equation (10) on p. 99.",
+        "prior_credit": "Paul Erdős proved the one-half lower bound in a 1953 letter published by Alfred Stöhr in 1955. Fritz Krückeberg proved a lower bound of one over the square root of two in 1961. Paul Erdős and Pál Turán proved the asymptotic upper bound with leading constant one for finite Sidon sets in their 1941 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an infinite strictly increasing sequence $1\\le a_1<a_2<\\cdots$ of positive integers satisfying the $B_2$ condition below such that, for $A(n)=|\\{i\\ge 1:a_i<n\\}|$,\n$$\n\\limsup_{n\\to\\infty}\\frac{A(n)}{\\sqrt n}=1?\n$$",
+          "title": "Erdős’s conjecture on attaining upper density one for an infinite Sidon sequence",
+          "value": "A proof would construct a single infinite sequence whose counts approach the optimal square-root scale along arbitrarily large cutoffs. A disproof would rule out attainment of that scale under Erdős’s printed definition."
+        },
+        "zh": {
+          "statement": "是否存在一个满足下述 $B_2$ 条件的正整数严格递增无限序列 $1\\le a_1<a_2<\\cdots$，使得对计数函数 $A(n)=|\\{i\\ge 1:a_i<n\\}|$ 有\n$$\n\\limsup_{n\\to\\infty}\\frac{A(n)}{\\sqrt n}=1?\n$$",
+          "title": "埃尔德什关于无限 Sidon 序列取到归一化上密度一的猜想",
+          "value": "证明需给出同一条无限序列，使其计数在任意大的某些截点趋近最优的平方根尺度。否证则会排除按埃尔德什原刊定义取到这一尺度的可能。"
+        }
+      }
+    }
+  }
 }
